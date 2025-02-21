@@ -1,0 +1,3 @@
+Creative Bioarray provides [customized cell line generation](https://acroscell.creative-bioarray.com/customized-ionic-channel-expression-system.html) designed to meet your screening needs. With more than 200 functionally validated custom cell lines and particular focus on over-expression of membrane proteins, our cell line generation services can be tailored to your needs including choice of host cell, constitutive or inducible expression and customized validation.
+
+You can also choose whether you want your compounds profiled in agonist or antagonist mode. All of our functional cell lines are offered in both modes. Counter-screen your “hits” against our parental cell lines when utilizing our technique platform to evaluate non-specific effects.
